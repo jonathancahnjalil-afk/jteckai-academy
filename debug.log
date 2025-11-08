@@ -1,0 +1,106 @@
+2025-11-04 14:10:46 - Form submission started
+2025-11-04 14:10:46 - Form data received - Name: Muhammad Jalil, Email: khanyasir115@gmail.com, Country: Pakistan
+2025-11-04 14:10:46 - File upload check - FILES array: Array
+(
+)
+
+2025-11-04 14:10:46 - File upload error: Unknown
+2025-11-06 18:11:12 - Form submission started
+2025-11-06 18:11:12 - Form data received - Name: Muhammad Jalil, Email: khanyasir115@gmail.com, Country: Pakistan
+2025-11-06 18:11:12 - File upload check - FILES array: Array
+(
+)
+
+2025-11-06 18:11:12 - File upload error: Unknown
+2025-11-07 01:48:51 - Form submission started
+2025-11-07 01:48:51 - Form data received - Name: Muhammad Umar, Email: umarmajid.pak@gmail.com, Country: Pakistan
+2025-11-07 01:48:51 - File upload check - FILES array: Array
+(
+)
+
+2025-11-07 01:48:51 - File upload error: Unknown
+2025-11-07 01:51:03 - Form submission started
+2025-11-07 01:51:03 - Form data received - Name: Muhammad Umar, Email: umarmajid.pak@gmail.com, Country: Pakistan
+2025-11-07 01:51:03 - File upload check - FILES array: Array
+(
+)
+
+2025-11-07 01:51:03 - File upload error: Unknown
+2025-11-07 04:58:47 - Form submission started
+2025-11-07 04:58:47 - Form data received - Name: Muhammad Jalil, Email: jalilsial77@gmail.com, Country: Pakistan
+2025-11-07 04:58:47 - File upload check - FILES array: Array
+(
+)
+
+2025-11-07 04:58:47 - File upload error: Unknown
+2025-11-07 07:54:42 - Form submission started
+2025-11-07 07:54:42 - Form data received - Name: Muhammad Jalil, Email: khanyasir115@gmail.com, Country: Pakistan
+2025-11-07 07:54:42 - File upload check - FILES array: Array
+(
+)
+
+2025-11-07 07:54:42 - File upload error: Unknown
+2025-11-07 08:00:12 - Form submission started
+2025-11-07 08:00:12 - Form data received - Name: Muhammad Jalil, Email: mevotoh599@fergetic.com, Country: Pakistan
+2025-11-07 08:00:12 - File upload check - FILES array: Array
+(
+)
+
+2025-11-07 08:00:12 - File upload error: Unknown
+2025-11-07 08:47:24 - === FORM SUBMISSION STARTED ===
+2025-11-07 08:47:24 - Form data - Name: Muhammad Jalil, WhatsApp: Pakistan, Country: Pakistan, Email: haxoyiv468@haotuwu.com, Payment: EasyPaisa
+2025-11-07 08:47:24 - Checking file upload...
+2025-11-07 08:47:24 - ❌ No file uploaded or file upload failed
+2025-11-07 09:00:06 - === FORM SUBMISSION STARTED ===
+2025-11-07 09:00:06 - POST Data: Array
+(
+    [fullName] => Muhammad Jalil
+    [whatsapp] => Pakistan
+    [country] => Pakistan
+    [email] => haxoyiv468@haotuwu.com
+    [payment_method] => EasyPaisa
+)
+
+2025-11-07 09:00:06 - FILES Data: Array
+(
+)
+
+2025-11-07 09:00:06 - Form data - Name: Muhammad Jalil, WhatsApp: Pakistan, Country: Pakistan, Email: haxoyiv468@haotuwu.com, Payment: EasyPaisa
+2025-11-07 09:00:06 - Checking file upload...
+2025-11-07 09:00:06 - ❌ No file upload data received - FILES array is empty
+2025-11-07 09:01:29 - === FORM SUBMISSION STARTED ===
+2025-11-07 09:01:29 - POST Data: Array
+(
+    [fullName] => Muhammad Jalil
+    [whatsapp] => Pakistan
+    [country] => Pakistan
+    [email] => mevotoh599@fergetic.com
+    [payment_method] => EasyPaisa
+)
+
+2025-11-07 09:01:29 - FILES Data: Array
+(
+)
+
+2025-11-07 09:01:29 - Form data - Name: Muhammad Jalil, WhatsApp: Pakistan, Country: Pakistan, Email: mevotoh599@fergetic.com, Payment: EasyPaisa
+2025-11-07 09:01:29 - Checking file upload...
+2025-11-07 09:01:29 - ❌ No file upload data received - FILES array is empty
+2025-11-07 20:48:09 - === FORM SUBMISSION STARTED ===
+2025-11-07 20:48:09 - POST Data: Array
+(
+    [fullName] => Muhammad Jalil
+    [whatsapp] => Pakistan
+    [country] => Pakistan
+    [email] => khanyasir115@gmail.com
+    [payment_method] => EasyPaisa
+)
+
+2025-11-07 20:48:09 - FILES Data: Array
+(
+)
+
+2025-11-07 20:48:09 - Form data - Name: Muhammad Jalil, WhatsApp: Pakistan, Country: Pakistan, Email: khanyasir115@gmail.com, Payment: EasyPaisa
+2025-11-07 20:48:09 - Checking file upload...
+2025-11-07 20:48:09 - ❌ No file upload data received - FILES array is empty
+2025-11-08 03:41:30 - === FORM SUBMISSION STARTED ===
+2025-11-08 04:30:34 - === FORM SUBMISSION STARTED ===
